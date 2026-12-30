@@ -218,6 +218,7 @@
     .foot ul a { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: .9rem; text-decoration: none; line-height: 2.05; }
     .foot ul a:hover { color: var(--lime); }
     .foot .right { text-align: right; }
+    .hits { display: inline-block; margin-top: 12px; }
 
     @media (max-width: 1180px) {
       .domains { grid-template-columns: repeat(3, 1fr); }
@@ -654,7 +655,9 @@
         <li><a href="https://www.linkedin.com/in/anbuchelvan-v-aa5b11260/">LinkedIn <svg class="icon"><use href="#i-out"/></svg></a></li>
         <li><a href="https://github.com/ZANYANBU">GitHub <svg class="icon"><use href="#i-out"/></svg></a></li>
       </ul>
-      <p class="right">Chennai, India<br>© 2026 V. Anbuchelvan</p>
+      <p class="right">Chennai, India<br>© 2026 V. Anbuchelvan<br>
+        <!-- Counts every page load, not people. Not lazy: it has to load even if nobody scrolls down here. -->
+        <a class="hits" href="https://hits.sh/zanyanbu.github.io/portfolio/"><img src="https://hits.sh/zanyanbu.github.io/portfolio.svg?view=today-total&amp;style=flat-square&amp;label=visits%20today%20%2F%20total&amp;color=7c3aed&amp;labelColor=1e1c28" alt="Visits today and in total" height="20" referrerpolicy="no-referrer"></a></p>
     </div>
   </footer>
 
